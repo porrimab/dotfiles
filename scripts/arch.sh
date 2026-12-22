@@ -43,6 +43,7 @@ if [[ "${INSTALL_STARSHIP:-0}" == "1" ]]; then
     if ! command -v starship &>/dev/null; then
         echo "Installing starship..."
         sudo pacman -S --noconfirm starship
+        starship preset nerd-font-symbols -o ~/.config/starship.toml
     fi
 fi
 

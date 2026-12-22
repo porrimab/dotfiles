@@ -23,7 +23,7 @@ sudo apt install -y  --no-install-recommends \
 # rustup のインストール
 if ! command -v rustup &>/dev/null; then
     echo "Installing rustup..."
-    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --no-modify-path
+    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
     # 現在のセッションでパスを通す
     source "$HOME/.cargo/env"
 else
@@ -58,6 +58,7 @@ if [[ "${INSTALL_STARSHIP:-0}" == "1" ]]; then
         cargo binstall -y starship || cargo install starship
         $HOME/.cargo/bin/starship completions bash > $HOME/.local/share/bash-completion/completions/starship
         $HOME/.cargo/bin/starship completions zsh > $HOME/.local/share/zsh/site-functions/_starship
+        $HOME/.cargo/bin/starship preset nerd-font-symbols -o ~/.config/starship.toml
     fi
 fi
 

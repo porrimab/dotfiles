@@ -103,6 +103,8 @@ zsh -c "zcompile $HOME/.zshrc; zcompile $HOME/.config/zsh/local.zsh"
 mkdir -p "$HOME/.cargo"
 cp -ri .cargo/. "$HOME/.cargo/"
 
+cp .nanorc "$HOME"
+
 if [ -f "$HOME/.zshrc.local" ]; then
     zsh -c "zcompile $HOME/.zshrc.local"
 fi

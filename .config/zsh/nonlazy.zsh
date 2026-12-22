@@ -45,7 +45,7 @@ if type "sheldon" &>/dev/null; then
 fi
 
 # load starship
-export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
+export STARSHIP_CONFIG="$HOME/.config/starship.toml"
 if type "starship" &>/dev/null; then
 	starship_path=$(command -v starship)
 	starship_cache="$ZSHRC_DIR/starship.zsh"
